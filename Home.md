@@ -1,0 +1,7 @@
+Finding gifs:
+* https://forgifs.com
+
+Useful tools for editing:
+* https://ezgif.com - for optimizing size of large gifs, cutting frames, resizing, etc.
+* "Create" on Giphy - for adding on text to gif
+
