@@ -1,5 +1,8 @@
-Finding gifs:
+Gif sources:
 * https://forgifs.com
+
+Reverse gif search:
+* https://tineye.com/
 
 Useful tools for editing:
 * https://ezgif.com - for optimizing size of large gifs, cutting frames, resizing, etc.
